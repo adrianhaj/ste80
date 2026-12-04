@@ -71,7 +71,7 @@ These are the strongest and most frequent tells. Act on one sighting.
 **Before:**
 > To be clear, I'm not saying microservices are bad. A tempting approach would be to split everything at once, but that would break the deploy. We split the billing service first.
 **After:**
-> We split the billing service out first.
+> A split of everything at once would break the deploy. We split the billing service out first.
 
 ## B. Rhythm by rule
 
@@ -126,11 +126,11 @@ Shapes and punctuation used everywhere, whether the meaning needs them or not.
 
 ### §11. Passive voice and missing subjects
 
-**Problem:** The text hides who acts, or drops the subject. Name the actor when it makes the action clearer. *Weak alone.* In Pass 2 this is a full rule (S6).
+**Problem:** The text hides who acts, or drops the subject. Name the actor when the text gives one and it makes the action clearer. Do not guess an actor. *Weak alone.* In Pass 2 this is a full rule (S6).
 **Before:**
 > No account needed. Your data is synced automatically.
 **After:**
-> You do not need an account. The app syncs your data automatically.
+> You do not need an account. Your data syncs automatically.
 
 ## C. Inflation and borrowed authority
 

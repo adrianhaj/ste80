@@ -36,7 +36,8 @@ These are paraphrases of the ASD-STE100 Issue 9 rule sections. They are not the 
 - Permitted forms: infinitive, imperative, simple present, simple past, simple future ("will"), and the past participle as an adjective only ("the installed module", "the module is installed" as a state).
 - Do not use perfect tenses ("has opened", "had been"), progressive tenses ("is running"), or modal-plus-passive forms ("can be adjusted", "is to be installed").
 - Use "-ing" forms only as part of a technical noun ("logging level") or in titles.
-- Use the active voice in procedures. In descriptions, use the passive only if you do not know the actor.
+- Use the active voice in procedures. In descriptions, use the passive only if you do not know the actor. Do not guess an actor that the source does not name.
+- Do not use "would". Write a hypothetical with "if" and "will" ("If we use the old pump, the pressure will be too low."). Do not write it as a fact.
 - Put the action in an approved verb, not in a noun: write "install the module", not "do the installation of the module". Exception: when the action word is approved only as a noun ("test", "check"), write "do a test of" or "do a check of".
 
 ## 4. Sentences
@@ -107,3 +108,4 @@ Go through this list before you return strict-mode text:
 - [ ] Each thing has one name across the whole text.
 - [ ] Warnings and cautions come before the step they protect.
 - [ ] Every fact, number and identifier from the source is still there, at the same strength.
+- [ ] Each reason, result and condition is still with its fact. Each pronoun points at the same noun as in the source.

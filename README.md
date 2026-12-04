@@ -61,7 +61,7 @@ Does this email sound like AI? Just tell me, don't rewrite it.
 | **Light** | "light touch", "just remove the AI stuff" | Pass 1, plus only the worst sentences from Pass 2. |
 | **Strict STE** | "strict", "full STE", procedures, safety notes | Pass 1 and all of Pass 2 at 100%. |
 
-The skill keeps every fact. It keeps "may" as "may" and "40+" as "40+". It adds nothing, and it flags contradictions in the source. If you add a sample of your own writing, the skill matches its sentence length, words and punctuation.
+The skill keeps every fact. It keeps "may" as "may", "40+" as "40+" and "would" as "would". Each reason and each condition stays with its fact. It adds nothing, and it flags contradictions in the source. If you add a sample of your own writing, the skill matches its sentence length, words and punctuation.
 
 ## The method
 
@@ -84,7 +84,7 @@ At 80%, the skill keeps all of the structure and only as much of the vocabulary 
 | Active voice, simple tenses | Always | Always |
 | Approved dictionary only | Yes | No, use the plain common word |
 | "check", "test" as verbs | No | Yes |
-| "may", "should" | No | Yes, for real uncertainty |
+| "may", "should", "could", "would" | No | Yes, for real uncertainty or a hypothetical |
 | Contractions | No | Yes, in casual text |
 | Semicolons | No | No |
 
@@ -101,7 +101,7 @@ STE fixes sentence structure. It does not remove chatbot phrases, so Pass 1 does
 | `skills/ste80/references/word-swaps.md` | More than 100 plain-word swaps |
 | `skills/ste80/references/worked-example.md` | One text after Pass 1 and after Pass 2 |
 | `skills/ste80/scripts/ste_check.sh`, `ste_check.awk` | The checker |
-| `evals/` | Eight cases in the `claude plugin eval` format |
+| `evals/` | Twelve cases in the `claude plugin eval` format |
 | `tests/` | Tests for the checker |
 
 The skill reports its edits by number, for example "§1, §8, S2", so you can look each one up.
