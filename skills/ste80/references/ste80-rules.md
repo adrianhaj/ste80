@@ -120,6 +120,8 @@ Keep the time and the mood of the source. A thing that no longer exists stays in
 **Not this** (the cron job does not exist, but the text says that it runs):
 > We rejected the cron job. It runs on every node and needs a lock.
 
+A past hypothetical keeps "would have". "Version 1 would have needed a second lock" does not become "needed", because that did not happen. It does not become "would need", because version 1 is gone. This is the one perfect form that 80% mode keeps.
+
 In strict mode, write the hypothetical with "if" and "will": "If we use the cron job, it will run on every node."
 
 ### 9. Use verbs, not nouns made from verbs

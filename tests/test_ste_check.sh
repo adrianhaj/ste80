@@ -112,6 +112,15 @@ finds "'garnered' -> get" "It garnered support." && finds "'bolstered' -> suppor
     finds "'aligns with'" "It aligns with the plan."
 ok "the other AI words of the skill are flagged" $?
 
+exits_on 0 "That layout would have needed a migration." &&
+    exits_on 0 "It wouldn't have needed a lock." &&
+    finds "perfect-tense" "That layout has needed a migration." &&
+    finds "perfect-tense" "That layout would have needed a migration." --strict
+ok "'would have' for a past hypothetical is not a perfect tense, except in strict mode" $?
+
+finds "'would' -> if + will for a hypothetical" "It would run on every node." --strict
+ok "the strict hint for 'would' keeps the hypothetical" $?
+
 finds "repeated-opening" "It reads the config. It checks the schema. It starts the server." &&
     exits_on 0 "It reads the config. Then it checks the schema. It starts the server."
 ok "three sentences in a row that start with the same pronoun are flagged" $?

@@ -72,7 +72,7 @@ BEGIN {
     swaps("quietly=(delete, unless it is about sound)|enduring=lasting, or delete|deep dive=look, review")
     swaps("align with=agree with, match|aligns with=agrees with, matches|aligned with=agreed with, matched")
     if (strict) {
-        swaps("need=necessary (adj)|may=can|might=can|could=can|should=must|shall=must|would=will, or if + will for a hypothetical|since=because", 1)
+        swaps("need=necessary (adj)|may=can|might=can|could=can|should=must|shall=must|would=if + will for a hypothetical, or the simple past for a habit|since=because", 1)
         swaps("both=the two|further=more|additional=more|acceptable=permitted|main=primary|portion=part", 1)
         swaps("required=necessary|insert=put|rotate=turn|avoid=prevent|follow=obey|inspect=examine", 1)
         swaps("e.g.=for example|i.e.=that is|etc.=and other", 1)
@@ -265,7 +265,13 @@ function next_match(re) {
     return 1
 }
 
-function start_scan(low) { REST = low; OFF = 0 }
+function start_scan(low) { REST = low; SCAN = low; OFF = 0 }
+
+# True when "would" or "wouldn't" stands before the last match: a past
+# hypothetical ("would have needed"), which 80% mode keeps.
+function after_would() {
+    return substr(SCAN, 1, OFF - length(M)) ~ /[^a-z]would(n't)?[ \t]+(not[ \t]+)?$/
+}
 
 function last_word(s) {
     s = tolower(s)
@@ -315,7 +321,8 @@ function check_line(no, line, raw,   low, i, m) {
     start_scan(low)
     while (next_match(MODAL_PASSIVE)) add(no, "modal-passive", "modal + passive: '" M "'")
     start_scan(low)
-    while (next_match(PERFECT)) add(no, "perfect-tense", "perfect tense: '" M "'")
+    while (next_match(PERFECT))
+        if (strict || !after_would()) add(no, "perfect-tense", "perfect tense: '" M "'")
     start_scan(low)
     while (next_match(PROGRESSIVE))
         if (!(last_word(M) in ING_NOUN_OK)) add(no, "progressive", "progressive tense: '" M "'")

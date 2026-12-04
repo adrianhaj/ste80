@@ -169,7 +169,7 @@ Act on §26 only when you can see the conversation or the text is plainly a repl
 | 4 | Keep articles, "that" and the verb. | Fragments are fine in tables, headings and labels. | Never. |
 | 5 | A sequence, options or more than two conditions become a vertical list. Number steps. | Do not chop reasoning into bullets. | Same |
 | 6 | Active voice. Name who acts when the source names the actor. When it does not, keep the passive and do not guess an actor. | Passive also if the actor does not matter. | Same |
-| 7 | Simple tenses: present, past, "will", imperative. Keep the past for a thing that no longer exists. | Keep "would" for a hypothetical, a rejected option or a future that is not decided. | No "would". Write the hypothetical with "if". |
+| 7 | Simple tenses: present, past, "will", imperative. Keep the past for a thing that no longer exists. | Keep "would" and "would have" for a hypothetical, a rejected option or a future that is not decided. | No "would". Write the hypothetical with "if". |
 | 8 | Put the action in the verb ("decide", not "make a decision"). No "-ing" chains. | Same | "check" and "test" are nouns only. |
 | 9 | Honest modals: "can", "must", "will". Keep the source's certainty. | "may" and "should" for real uncertainty or advice. | Only can, must, will. |
 | 10 | Plain words, one meaning each ("use", not "utilize"). One exact verb for a phrasal verb. | Keep a word when the swap sounds odd. | Approved words only. |
@@ -192,7 +192,7 @@ Short sentences tempt the writer to drop qualifiers, and Pass 1 tempts the write
 
 - **Keep every fact.** If a fact does not fit the style, change the sentence, not the fact.
 - **Keep the links between facts.** A reason, result or condition stays with the fact it belongs to.
-- **Keep certainty at its strength.** "may", "probably", "in most cases" survive in some form. "Might fail" becomes "can fail", never "fails". "Would run" never becomes "runs" or "will run".
+- **Keep certainty at its strength.** "may", "probably", "in most cases" survive in some form. "Might fail" becomes "can fail", never "fails". "Would run" never becomes "runs", or a "will run" that has no "if".
 - **Keep numbers, names, dates, quotes and identifiers exact.** "40+" stays "40+", not "about 40".
 - **Add nothing.** No new facts, actors, examples, reasons, quotes, sources or warnings. Fiction is exempt.
 - **Do not make words vaguer.** If the source does not say what "verify" means, do not expand it.

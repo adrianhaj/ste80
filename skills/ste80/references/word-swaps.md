@@ -89,10 +89,11 @@ How to use this list:
 | should (advice) | we recommend that you ..., or the imperative |
 | may (permission) | can |
 | may, might, could (possibility) | can, possibly |
-| would (habit, polite request) | the present tense, or the imperative |
+| would (past habit) | the simple past |
+| would (polite request) | the present tense, or the imperative |
 | would (hypothetical, rejected option, future that is not decided) | keep "would" (80%); "if ..., ... will" (strict) |
 
-Keep the strength of the original. Do not turn "might" into a certain statement. Do not turn "would run" into "runs" or "will run".
+Keep the strength of the original. Do not turn "might" into a certain statement. Do not turn "would run" into "runs", or into a "will run" that has no "if".
 
 ## 6. Connectors and adverbs
 
