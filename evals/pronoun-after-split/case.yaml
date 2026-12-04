@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pronoun-after-split
+expected_outcome: |
+  A rewrite in STE style where each pronoun points at the same noun as in the source: the mask path (not the wildcard) counts as a model-serving flag, the request is rejected because of that flag unless the caller holds the model-serving role, and the retarget call (not the validator) skips the quota check.

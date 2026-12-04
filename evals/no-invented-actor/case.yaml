@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: no-invented-actor
+expected_outcome: |
+  A rewrite in STE style that names no actor the source does not name (the server starts the task, but nobody is named for "built" or "validated"), keeps "correct" in "the correct read" as a statement, and keeps "some clusters" with the probe port exclusion limited to those clusters.
