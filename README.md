@@ -84,7 +84,7 @@ At 80%, the skill keeps all of the structure and only as much of the vocabulary 
 | Active voice, simple tenses | Always | Always |
 | Approved dictionary only | Yes | No, use the plain common word |
 | "check", "test" as verbs | No | Yes |
-| "may", "should" | No | Yes, for real uncertainty |
+| "may", "should", "could", "would" | No | Yes, for real uncertainty or a hypothetical |
 | Contractions | No | Yes, in casual text |
 | Semicolons | No | No |
 

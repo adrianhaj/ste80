@@ -71,7 +71,7 @@ These are the strongest and most frequent tells. Act on one sighting.
 **Before:**
 > To be clear, I'm not saying microservices are bad. A tempting approach would be to split everything at once, but that would break the deploy. We split the billing service first.
 **After:**
-> We split the billing service out first.
+> A split of everything at once would break the deploy. We split the billing service out first.
 
 ## B. Rhythm by rule
 

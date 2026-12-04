@@ -34,7 +34,7 @@ The long-form numbers here (1 to 23) are finer than the S-rules in SKILL.md. The
 > The configuration file, which is loaded at startup and can be overridden by environment variables, controls the cache size as well as the timeout, and should be kept in version control.
 
 **After:**
-> The configuration file controls the cache size and the timeout. The application reads this file when it starts. Environment variables can override the values in the file. Keep the file in version control.
+> The configuration file controls the cache size and the timeout. The file is loaded at startup. Environment variables can override the values in the file. Keep the file in version control.
 
 A reason, a result or a condition is part of the idea. When you split a sentence, keep the link word ("because", "so", "since", "if", "unless") with the same fact. Keep the two parts in one sentence, or start the next sentence with "So" or "Because of this".
 
@@ -233,7 +233,7 @@ A pronoun is a second name for a thing, so it must point at one clear noun. A sp
 > Running the migration will drop the users table, so make a backup first.
 
 **After:**
-> **CAUTION:** Make a backup of the database before you run the migration. The migration deletes the users table.
+> **CAUTION:** Make a backup before you run the migration, because the migration deletes the users table.
 
 ## E. Punctuation
 
@@ -255,5 +255,5 @@ A pronoun is a second name for a thing, so it must point at one clear noun. A sp
 - **Length limits.** A small overrun is fine if the split would hurt meaning.
 - **Tone.** Warmth is allowed. A short greeting in an email or a "thanks" stays.
 
-80% mode never relaxes these: one idea per sentence, active voice, simple tenses, no filler, one term per thing, all facts kept. Each reason and each condition stays with its fact.
+80% mode never relaxes these: one idea per sentence, active voice, simple tenses, no filler, one term per thing, all facts kept. Rules 7 and 8 set two limits: the passive stays when the source names no actor, and "would" stays for a hypothetical. Each reason and each condition stays with its fact.
 
