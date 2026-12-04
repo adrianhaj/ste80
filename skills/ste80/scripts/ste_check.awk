@@ -72,7 +72,7 @@ BEGIN {
     swaps("quietly=(delete, unless it is about sound)|enduring=lasting, or delete|deep dive=look, review")
     swaps("align with=agree with, match|aligns with=agrees with, matches|aligned with=agreed with, matched")
     if (strict) {
-        swaps("need=necessary (adj)|may=can|might=can|could=can|should=must|shall=must|would=will|since=because", 1)
+        swaps("need=necessary (adj)|may=can|might=can|could=can|should=must|shall=must|would=will, or if + will for a hypothetical|since=because", 1)
         swaps("both=the two|further=more|additional=more|acceptable=permitted|main=primary|portion=part", 1)
         swaps("required=necessary|insert=put|rotate=turn|avoid=prevent|follow=obey|inspect=examine", 1)
         swaps("e.g.=for example|i.e.=that is|etc.=and other", 1)

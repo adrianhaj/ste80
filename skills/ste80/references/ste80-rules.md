@@ -36,6 +36,19 @@ The long-form numbers here (1 to 23) are finer than the S-rules in SKILL.md. The
 **After:**
 > The configuration file controls the cache size and the timeout. The application reads this file when it starts. Environment variables can override the values in the file. Keep the file in version control.
 
+A reason, a result or a condition is part of the idea. When you split a sentence, keep the link word ("because", "so", "since", "if", "unless") with the same fact. Keep the two parts in one sentence, or start the next sentence with "So" or "Because of this".
+
+Never drop the link word, and never move a reason to a different fact. A chain has one link word for each step: "X, since Y, so Z" becomes "X, because Y. So Z.", not "X. Y. So Z."
+
+**Before:**
+> The job retries three times because the upstream API drops about 1% of requests, and it writes each failure to the audit log, so the on-call engineer can see a pattern.
+
+**After:**
+> The job retries three times, because the upstream API drops about 1% of requests. The job writes each failure to the audit log, so the on-call engineer can see a pattern.
+
+**Not this** (the reader can no longer tell which fact is the reason for which):
+> The job retries three times. The upstream API drops about 1% of requests. The on-call engineer can see a pattern. The job writes each failure to the audit log.
+
 ### 2. Keep sentences short
 
 **Rule:** Instructions: 20 words or fewer. Descriptions: 25 words or fewer. Aim for an average of about 15. A number with its unit, a code identifier, a name or a quoted string counts as one word.
@@ -70,19 +83,21 @@ In 80% mode, terse fragments are acceptable in tables, headings and short UI lab
 
 ### 6. Link related sentences
 
-**Rule:** Short sentences need clear joints. Use simple connectors: "but", "because", "thus", "as a result", "then", "after", "before", "if", "when". Do not use "however", "furthermore", "moreover", "additionally".
+**Rule:** Short sentences need clear joints. Use simple connectors: "but", "because", "so", "thus", "as a result", "then", "after", "before", "if", "when". Do not use "however", "furthermore", "moreover", "additionally".
 
 ## B. Verbs
 
 ### 7. Use the active voice
 
-**Rule:** Name who does the action. Use the passive only in descriptions where the actor is unknown or not important.
+**Rule:** Name who does the action, if the source names the actor. Use the passive in descriptions where the source does not name the actor, or where the actor is not important. Do not guess an actor. A wrong actor is a wrong fact.
 
 **Before:**
 > The token is validated by the gateway before the request is forwarded.
 
 **After:**
-> The gateway validates the token. Then it sends the request to the server.
+> The gateway validates the token. Then the request is forwarded.
+
+The source names the gateway for the first action only. It does not say who forwards the request, or where to. So the second part stays passive, and the rewrite adds no "to the server".
 
 ### 8. Use simple tenses only
 
@@ -93,6 +108,19 @@ In 80% mode, terse fragments are acceptable in tables, headings and short UI lab
 
 **After:**
 > In version 2.3 and later versions, a race condition causes failures.
+
+Keep the time and the mood of the source. A thing that no longer exists stays in the past: "Version 1 stored the keys in one file" does not become "stores". In 80% mode, "would" stays for a hypothetical, a rejected option or a future that is not decided:
+
+**Before:**
+> We rejected the cron job, since it would be running on every node and would need a lock.
+
+**After:**
+> We rejected the cron job, because it would run on every node and would need a lock.
+
+**Not this** (the cron job does not exist, but the text says that it runs):
+> We rejected the cron job. It runs on every node and needs a lock.
+
+In strict mode, write the hypothetical with "if" and "will": "If we use the cron job, it will run on every node."
 
 ### 9. Use verbs, not nouns made from verbs
 
@@ -113,9 +141,9 @@ In 80% mode, terse fragments are acceptable in tables, headings and short UI lab
 
 ### 11. Avoid modal hedging
 
-**Rule:** STE uses "can" for possibility and ability, "must" for obligation, and "will" for the future. Replace "may", "might", "could", "should", "shall" and "would" with one of these, with the same strength of meaning.
+**Rule:** STE uses "can" for possibility and ability, "must" for obligation, and "will" for the future. Replace "may", "might", "could", "should" and "shall" with one of these, with the same strength of meaning.
 
-Be careful here. If the source is uncertain, keep the uncertainty. "This might fail" becomes "This can fail" or "Possibly, this fails", not "This fails".
+Be careful here. If the source is uncertain, keep the uncertainty. "This might fail" becomes "This can fail" or "Possibly, this fails", not "This fails". A "would" for a hypothetical is not a hedge. Do not replace it with "will" or the present tense (see rule 8).
 
 ### 12. No phrasal verbs
 
@@ -130,6 +158,17 @@ Be careful here. If the source is uncertain, keep the uncertainty. "This might f
 ### 14. One term per thing
 
 **Rule:** Name each object, concept or role with one term and keep it. Do not switch between "server", "host", "machine" and "node" for the same thing. Do not cycle synonyms for variety. Readers think a new word means a new thing.
+
+A pronoun is a second name for a thing, so it must point at one clear noun. A split often breaks this, because the pronoun now starts a new sentence. If "it", "this" or "that" could point at two nouns, repeat the noun, or write "this value" or "this step".
+
+**Before:**
+> The loader also sets the cache key, which must be different for each tenant.
+
+**After:**
+> The loader also sets the cache key. The cache key must be different for each tenant.
+
+**Not this** ("It" now reads as the loader):
+> The loader also sets the cache key. It must be different for each tenant.
 
 ### 15. Use the plain word
 
@@ -214,5 +253,5 @@ Be careful here. If the source is uncertain, keep the uncertainty. "This might f
 - **Length limits.** A small overrun is fine if the split would hurt meaning.
 - **Tone.** Warmth is allowed. A short greeting in an email or a "thanks" stays.
 
-80% mode never relaxes these: one idea per sentence, active voice, simple tenses, no filler, one term per thing, all facts kept.
+80% mode never relaxes these: one idea per sentence, active voice, simple tenses, no filler, one term per thing, all facts kept. Each reason and each condition stays with its fact.
 

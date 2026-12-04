@@ -61,7 +61,7 @@ Does this email sound like AI? Just tell me, don't rewrite it.
 | **Light** | "light touch", "just remove the AI stuff" | Pass 1, plus only the worst sentences from Pass 2. |
 | **Strict STE** | "strict", "full STE", procedures, safety notes | Pass 1 and all of Pass 2 at 100%. |
 
-The skill keeps every fact. It keeps "may" as "may" and "40+" as "40+". It adds nothing, and it flags contradictions in the source. If you add a sample of your own writing, the skill matches its sentence length, words and punctuation.
+The skill keeps every fact. It keeps "may" as "may", "40+" as "40+" and "would" as "would". Each reason and each condition stays with its fact. It adds nothing, and it flags contradictions in the source. If you add a sample of your own writing, the skill matches its sentence length, words and punctuation.
 
 ## The method
 
